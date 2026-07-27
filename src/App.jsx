@@ -4,7 +4,7 @@ import Navbar from './components/Navbar';
 import PorscheShowcase from './components/PorscheShowcase';
 import InteractiveModelViewer from './components/InteractiveModelViewer';
 import EngineeringHighlights from './components/EngineeringHighlights';
-import ScrollDotNav from './components/ScrollDotNav';
+import Scrolldotnav from './components/Scrolldotnav';
 import TestDriveCTA from './components/TestDriveCTA';
 import loaderManager from './utils/loaderManager';
 import EngineeringShowcase from './components/EngineeringShowcase';
@@ -47,7 +47,7 @@ function App() {
       {entered && (
         <div className="transition-all duration-1000">
 
-          <ScrollDotNav />
+          <Scrolldotnav />
 
           <Navbar />
 
